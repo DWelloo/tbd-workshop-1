@@ -285,6 +285,6 @@ jobs:
 ```
 
 ***paste screenshot/log snippet confirming the auto-destroy ran***
-
+![alt text](screenshots/image.png)
 ***write one sentence why scheduling cleanup helps in this workshop***
 Scheduling cleanup helps ensure that unused cloud resources are automatically destroyed, preventing unnecessary costs and keeping the workshop environment tidy.

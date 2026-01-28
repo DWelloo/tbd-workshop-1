@@ -70,6 +70,7 @@ module "dataproc" {
   subnet        = module.vpc.subnets[local.notebook_subnet_id].id
   machine_type  = "e2-standard-2"
   image_version = "2.2.69-ubuntu22"
+  node_count = 4
 }
 
 ## Uncomment for Dataproc batches (serverless)

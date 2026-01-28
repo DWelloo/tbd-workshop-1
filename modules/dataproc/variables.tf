@@ -24,3 +24,8 @@ variable "image_version" {
   type    = string
   default = "2.2.69-ubuntu22"
 }
+variable "node_count" {
+   type = number
+   description = "Num of Dataproc worker nodes"
+   default = 1
+}
